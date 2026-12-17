@@ -1,14 +1,14 @@
 class Solution:
     def isPalindrome(self, s: str) -> bool:
-        if s is None:
+        if s==" ":
             return True
         
-        text=""
+        s = s.lower()
+        word = ""
         for i in s:
             if i.isalnum():
-                text=text+(i.lower())
+                word+=i
 
-        if (text==text[::-1]):
-            return True
-        else:
-            return False
+        rev_s = word[::-1]
+
+        return word==rev_s
