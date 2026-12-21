@@ -9,10 +9,12 @@ class Solution:
                 num = num//10
             return total
         
-        while n>=10:
+        ans = []
+        while n>1:
             n = calculateSum(n)
+            if n not in ans:
+                ans.append(n)
+            else:
+                break
 
-        if n==1 or n==7:
-            return True
-        else:
-            return False
+        return n==1
