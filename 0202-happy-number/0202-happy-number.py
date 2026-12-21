@@ -9,11 +9,11 @@ class Solution:
                 num = num//10
             return total
         
-        ans = []
+        ans = set()
         while n>1:
             n = calculateSum(n)
             if n not in ans:
-                ans.append(n)
+                ans.add(n)
             else:
                 break
 
