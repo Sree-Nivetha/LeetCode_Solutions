@@ -12,14 +12,11 @@ class Solution:
         if k>=l:
             return 0
         else:
-            if all(val==1 for val in d.values()):
-                return n-k
-            else:
-                ans = 0
-                while l!=k:
-                    min_key = min(d,key=d.get)
-                    ans += d[min_key]
-                    d.pop(min_key)
-                    l = len(d)
+            ans = 0
+            while l!=k:
+                min_key = min(d,key=d.get)
+                ans += d[min_key]
+                d.pop(min_key)
+                l = len(d)
 
-                return ans
+            return ans
