@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/0415-add-strings) |
+| [1603-design-parking-system](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/1603-design-parking-system) |
 | [1920-build-array-from-permutation](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/1920-build-array-from-permutation) |
 | [3612-process-string-with-special-operations-i](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/3614-process-string-with-special-operations-ii) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/0594-longest-harmonious-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/1189-maximum-number-of-balloons) |
 | [1512-number-of-good-pairs](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/1512-number-of-good-pairs) |
+| [1603-design-parking-system](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/1603-design-parking-system) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -361,4 +363,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/0202-happy-number) |
+## Design
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/Sree-Nivetha/LeetCode_Solutions/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
